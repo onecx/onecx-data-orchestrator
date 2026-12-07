@@ -10,6 +10,6 @@ dependencies:
   version: 1.10.0-rc.10
 - name: onecx-data-orchestrator-ui
   repository: oci://ghcr.io/onecx/charts
-  version: 1.8.0-rc.12
-digest: sha256:54bb2d96bfaec53f193e1b8ceedc0174bbe180be491a05f20d6087d4c3819d65
-generated: "2026-12-04T15:44:34.012809558Z"
+  version: 1.8.0-rc.13
+digest: sha256:0c1e4db594c3b8200d83e8ec0224c61f93230d27a8001a032f41c69c21f9298d
+generated: "2026-12-07T11:39:52.124392005Z"
