@@ -4,12 +4,12 @@ dependencies:
   version: 0.4.0
 - name: onecx-data-orchestrator-operator
   repository: oci://ghcr.io/onecx/charts
-  version: 1.12.0-rc.10
+  version: 1.12.0-rc.11
 - name: onecx-data-orchestrator-bff
   repository: oci://ghcr.io/onecx/charts
   version: 1.10.0-rc.11
 - name: onecx-data-orchestrator-ui
   repository: oci://ghcr.io/onecx/charts
   version: 1.8.0-rc.13
-digest: sha256:f8c7f1c8e185c2ef7d592d96f64ea22b994c7ac89e7f6c4599acca6067b0321d
-generated: "2026-12-09T21:28:12.403716893Z"
+digest: sha256:26472e65980739dde4d846884e21e6083a8f7861413cd3538778c4a8a36fa48b
+generated: "2026-12-09T21:33:43.591741581Z"
